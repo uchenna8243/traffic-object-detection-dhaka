@@ -19,8 +19,9 @@ Python · PyTorch · Ultralytics YOLO · OpenCV · pandas · Jupyter
 ## Skills shown
 Object detection · Bounding boxes · Annotation formats · Custom model training · Video processing
 
-## Repository status
-The project notebooks and scripts are being prepared for upload and will be added here shortly.
+## Code availability
+
+This project was completed on WorldQuant University's learning platform. The course notebooks are WorldQuant University's copyrighted material and, under the programme's terms, stay on that platform, so this repository describes my work rather than hosting the code. I am happy to walk through the approach and results in an interview.
 
 ## Programme
 Completed as part of the **WorldQuant University Applied AI Lab: Deep Learning for Computer Vision** (Jul 2025).
